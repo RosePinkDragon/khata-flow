@@ -1,0 +1,6 @@
+{
+  "name": "KhataFlow",
+  "description": "Private, offline-first personal finance web app for users in India to track debts, daily expenses, and payoff plans on-device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
